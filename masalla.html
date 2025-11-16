@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Más Allá - Archivo Creepypasta</title>
+    
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <h1>Más Allá: Cuando la Ficción Cruza la Línea</h1>
+    </header>
+
+    <img src="img/creepychan.jpg" alt="Icono" class="esquina">
+
+<style>
+  .esquina {
+    position: fixed;
+    top: 10px;      
+    left: 10px;     
+    width: 120px;  
+    height: 120px;  
+    z-index: 1000;
+  }
+</style>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="creepy.html">Creepypastas legendarios</a></li>
+            <li><a href="masalla.html">Más allá</a></li>
+        </ul>
+    </nav>  
+
+    <main>
+
+        <article>
+            
+            <section>
+                <h2>El Límite Borroso entre el Mito y la Realidad</h2>
+                <p>Aunque los <strong>creepypastas</strong> son historias de ficción diseñadas para asustar, su poder de sugestión ha demostrado ser peligrosamente real. En raras pero trágicas ocasiones, estas leyendas digitales han salido de la pantalla para inspirar <strong>actos de violencia en el mundo real.</strong></p>
+                <p>Aquí documentamos tres de los casos más mediáticos donde la línea entre la fantasía y la realidad se desvaneció por completo. Recuerda, veterano internauta lo mucho que nos aterraron tantas historias, auténtica <strong>gasolina de pesadillas</strong> que a muchos nos dejaron semanas e incluso meses yendo de medianoche a la cama de nuestros padres por haber sufrido auténticos ataques de pánico. Imagina este miedo en la mente de un niño con trastornos como esquizofrenia, o a veces ni eso, solo bastaba ser lo suficiente susceptible para caer en el hechizo de alguno de estos entes.</p>
+            </section>
+
+            <section>
+                <h3>1. El Caso de Slender Man (Wisconsin, 2014)</h3>
+                <img src="img/niñas.webp" alt="Imagen de las chicas" width="400">
+                <p>El caso más infame ocurrió en Waukesha, Wisconsin. Dos niñas de 12 años, Anissa Weier y Morgan Geyser, llevaron a su amiga Payton Leutner a un bosque cercano y la apuñalaron 19 veces.</p>
+                <p>Cuando fueron interrogadas, las niñas declararon que lo hicieron para convertirse en "proxies" (representantes) de <strong>Slender Man</strong>, Creían que si no cometían el asesinato, Slender Man dañaría a sus familias. Afortunadamente, Payton Leutner sobrevivió milagrosamente al ataque.</p>
+            </section>
+            
+            <section>
+                <h3>2. La Tragedia de "Laughing Jack" (Indiana, 2015)</h3>
+                <img src="img/jackkk.jpg" alt="Imagen de Lughing Jack" width="200">
+                <p>En Indiana, una niña de 12 años fue acusada de apuñalar fatalmente a su madrastra. La niña alegó que una entidad de creepypasta conocida como <em>"Laughing Jack"</em> le había ordenado cometer el acto.</p>
+                <p>Según los informes, la niña había suplicado ayuda psiquiátrica antes del incidente, afirmando que este personaje ficticio la atormentaba. Este caso destacó la vulnerabilidad de las mentes jóvenes a narrativas oscuras y la necesidad de diferenciar la enfermedad mental de la simple "influencia".</p>
+            </section>
+
+            <section>
+                <h3>3. El Ataque con Arma Blanca maquillada de Jeff The Killer (Moscú, 2014)</h3>
+                <img src="img/jeff cosplay.jpg" alt="Imagen de Jeff the Killer" width="200">
+                <p>En 2014, en Moscú, Rusia, dos adolescentes, de 15 y 16 años, fueron arrestadas después de apuñalar repetidamente a una joven de 16 años y luego intentar quemar su cuerpo, ambas iban maquilladads como <strong>Jeff The Killer</strong>.</p>
+                <p>Los informes de la policía indicaron que las atacantes habían desarrollado una obsesión por los creepypastas y las películas de terror, especificamente más por <strong>Jeff The Killer</strong>. Recibieron inmediatamente internamiento psiquiátrico.</p>
+            </section>
+
+            <section>
+                <h2>¡Envía tu historia!</h2>
+                <p>¿Has tenido alguna experiencia que desafíe la lógica? ¿Un encuentro con lo inexplicable? Compártelo con nosotros.</p>
+                
+                <form action="enviar.php" method="POST">
+                    <fieldset>
+                        <legend>Datos del avistamiento</legend>
+
+                        <label for="email">Correo:</label>
+                        <input type="email" id="email" name="email_usuario" required>
+                        <br><br>
+
+                        <label for="fecha">Fecha del suceso:</label>
+                        <input type="date" id="fecha" name="fecha_suceso">
+                        <br><br>
+                        
+                        <label for="nivel_miedo">Nivel de Miedo (1-10):</label>
+                        <input type="range" id="nivel_miedo" name="nivel_miedo" min="1" max="10">
+                        <br><br>
+
+                        <label for="testigos">Testigos (0-10):</label>
+                        <input type="number" id="testigos" name="testigos" min="0" max="10">
+                        <br><br>
+                        
+                        <label for="cp">Código Postal (5 dígitos):</label>
+                        <input type="text" id="cp" name="codigo_postal" pattern="[0-9]{5}" title="Debe introducir 5 números">
+                        <br><br>
+
+                        <label for="historia">Tu historia:</label><br>
+                        <textarea id="historia" name="historia_usuario" rows="5" cols="50"></textarea>
+                        <br><br>
+
+                        <button type="submit">Enviar Historia</button>
+                    </fieldset>
+                </form>
+            </section>
+        
+        </article>
+
+        <aside>
+            <h3>Advertencia</h3>
+            <p>El contenido de esta página describe eventos reales y trágicos. Se presenta con fines informativos y de concienciación sobre la influencia de los medios digitales.</p>
+            <p>Este sitio no promueve ni glorifica la violencia. Si tú o alguien que conoces está luchando con pensamientos oscuros, busca ayuda profesional.</p>
+            
+            <p>Recuerda la diferencia: Ficción<sup>1</sup> (lo que lees aquí) y Realidad<sup>2</sup>(tus acciones).</p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>Proyecto HTML5 y CSS3 - Copyright 2025.</p>
+    </footer>
+
+</body>
+</html>

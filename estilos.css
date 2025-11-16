@@ -1,0 +1,293 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+@font-face {
+    font-family: 'MiFuentePersonalizada'; 
+    src: url('../fuentes/MiFuente.woff2') format('woff2'); 
+}
+
+
+body {
+    background-image: url('../img/fondo-cuerpo.jpg');
+    color: #E0E0E0; 
+    font-family: 'Times New Roman', Times, serif; 
+    line-height: 1.6;
+    
+    padding-top: 50px; 
+
+    
+}
+
+
+header {
+    padding: 30px 15px;
+    text-align: center;
+    border-bottom: 2px solid #FF0000; 
+    
+    
+    background-image: url('../img/hero-bg.jpg.avif'); 
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+
+h1, h2 {
+    
+    font-family: 'MiFuentePersonalizada', 'Times New Roman', serif;
+    color: #FFFFFF;
+    
+    
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #FF0000;
+    margin-bottom: 10px;
+}
+
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #111111;
+    border-bottom: 1px solid #333;
+    padding: 10px 0;
+    
+    
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    
+    
+    z-index: 100;
+}
+
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #FF0000;
+    font-weight: bold;
+    padding: 5px;
+}
+
+
+nav a:hover {
+    background-color: #FF0000;
+    color: #FFFFFF;
+}
+
+
+nav ul li a::before {
+    content: "[ ";
+    color: #555;
+}
+nav ul li a::after {
+    content: " ]";
+    color: #555;
+}
+
+
+
+main {
+    width: 90%;
+    max-width: 960px;
+    margin: 20px auto; 
+    
+    display: grid;
+    
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+
+main > article:only-child {
+    grid-column: 1 / -1; 
+}
+
+
+article {
+    border-right: 1px dashed #444; 
+    padding-right: 20px;
+}
+
+aside {
+    background-color: #0a0a0a;
+    border: 1px solid #333;
+    padding: 10px;
+    
+    
+    border-radius: 3px;
+}
+
+footer {
+    border-top: 1px solid #333;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    color: #666;
+}
+
+
+article p {
+    text-align: justify;    
+    letter-spacing: 0.2px; 
+    margin-bottom: 15px;
+}
+
+
+aside h3 {
+    text-transform: uppercase;
+    font-size: 1.1em;
+}
+
+
+sup {
+    vertical-align: super;
+    font-size: 0.8em;
+    color: #FF0000;
+}
+sub {
+    vertical-align: sub;
+    font-size: 0.8em;
+}
+
+
+iframe, img {
+    max-width: 100%;
+    height: auto;
+    border: 2px solid #333;
+    
+    
+    opacity: 0.9;
+    
+    
+    border-radius: 3px;
+}
+
+
+
+table {
+    width: 100%;
+    margin: 20px 0;
+    
+    
+    border-collapse: collapse; 
+}
+
+table th, table td {
+    border: 1px solid #555; 
+    padding: 8px;
+    
+    
+    vertical-align: middle; 
+}
+
+table thead th {
+    background-color: #222;
+    color: #FF0000;
+}
+
+
+table tbody tr:nth-child(even) {
+    background-color: #1a1a1a;
+}
+
+
+
+article ul ul {
+    list-style-type: square; 
+    margin-left: 20px;
+}
+
+
+#slender, #jeff, #ben, #smile, #sonic, #rake, #jack, #calamardo {
+    border-top: 1px dashed #FF0000;
+    margin-top: 25px;
+    padding-top: 15px;
+}
+
+details {
+    background-color: #0a0a0a;
+    border: 1px solid #333;
+    margin: 15px 0;
+    
+    
+    border-radius: 3px;
+}
+
+summary {
+    cursor: pointer;
+    padding: 10px;
+    font-weight: bold;
+    color: #E0E0E0;
+}
+
+
+
+fieldset {
+    border: 1px solid #444;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+legend {
+    color: #FF0000;
+    font-weight: bold;
+    padding: 0 5px;
+}
+
+
+input[type="email"],
+input[type="date"],
+input[type="range"],
+input[type="number"],
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 5px;
+    background-color: #111;
+    color: #E0E0E0;
+    border: 1px solid #444;
+    font-family: 'Times New Roman', Times, serif; 
+    margin-bottom: 10px;
+}
+
+
+button[type="submit"] {
+    background-color: #FF0000;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #AA0000; 
+}
+
+
+
+.clase-para-demostracion {
+    border: 1px dotted #FF0000;
+    background-color: #330000;
+}
